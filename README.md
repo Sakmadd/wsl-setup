@@ -7,7 +7,7 @@ Setup otomatis WSL development environment di Windows — dari nol hingga siap c
 ### Step 1 — Windows (PowerShell sebagai Administrator)
 
 ```powershell
-irm https://raw.githubusercontent.com/USERNAME/dev-setup/main/1_windows_setup.ps1 | iex
+https://raw.githubusercontent.com/Sakmadd/dev-setup/main/1_windows_setup.ps1 | iex
 ```
 
 Restart PC setelah selesai. Ubuntu akan meminta username & password saat pertama kali terbuka.
@@ -17,7 +17,7 @@ Restart PC setelah selesai. Ubuntu akan meminta username & password saat pertama
 ### Step 2 — Ubuntu (setelah restart)
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/USERNAME/dev-setup/main/2_ubuntu_setup.sh)
+bash <(curl -fsSLhttps://raw.githubusercontent.com/Sakmadd/dev-setup/main/2_ubuntu_setup.sh)
 ```
 
 Script akan menanyakan beberapa input lalu menginstall semuanya secara otomatis.
